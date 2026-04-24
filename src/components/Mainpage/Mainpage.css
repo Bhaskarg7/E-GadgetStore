@@ -1,0 +1,346 @@
+.main-page {
+  background: linear-gradient(180deg, var(--color-background) 0%, rgba(233, 69, 96, 0.05) 100%);
+  padding-bottom: 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.main-page::before {
+  content: '';
+  position: absolute;
+  top: -20%;
+  left: -10%;
+  width: 50vw;
+  height: 50vw;
+  background: radial-gradient(circle, rgba(233, 69, 96, 0.1) 0%, transparent 70%);
+  border-radius: 50%;
+  z-index: 0;
+  animation: pulseBlob 8s infinite alternate;
+}
+
+@keyframes pulseBlob {
+  0% { transform: scale(1) translate(0, 0); }
+  100% { transform: scale(1.1) translate(20px, 20px); }
+}
+
+.slider-container {
+  position: relative;
+  display: flex;
+  gap: 5rem;
+  margin-top: 2rem;
+  z-index: 1;
+}
+
+.slider h1 {
+  font-size: 3.5rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  color: var(--color-secondary);
+  animation: slideUp 0.8s ease-out forwards;
+}
+
+.slider p {
+  margin: 1.5rem 0 2.5rem 0;
+  font-size: 1.2rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  max-width: 90%;
+  animation: slideUp 1s ease-out forwards;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.slick-track {
+  display: flex;
+  align-items: center;
+}
+
+.slider ul {
+  position: absolute;
+  bottom: -40px;
+}
+
+.slider ul li button {
+  background: transparent;
+  color: transparent;
+}
+
+.slider ul li button::before {
+  font-size: 15px;
+  color: var(--color-secondary);
+  position: absolute;
+  top: 2px;
+  left: 0;
+  margin: auto;
+  opacity: 0.5;
+  transition: var(--transition-fast);
+}
+
+.slider ul li.slick-active button::before {
+  opacity: 1;
+  color: var(--color-primary);
+  transform: scale(1.2);
+}
+
+.slider .box {
+  display: flex !important;
+  gap: 5rem;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.slider .box .left {
+  flex: 1;
+}
+
+.slider .box .right {
+  flex: 1;
+  position: relative;
+}
+
+.slider .box img {
+  max-width: 100%;
+  height: auto;
+  filter: drop-shadow(0 20px 30px rgba(0,0,0,0.15));
+  transition: var(--transition-normal);
+}
+
+.slider .box:hover img {
+  transform: translateY(-10px) scale(1.02);
+}
+
+.img img {
+  width: 100%;
+  height: auto;
+}
+
+/* Product Related CSS */
+
+.product {
+  background: var(--color-surface);
+  padding: 20px;
+  position: relative;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  margin: 10px;
+  transition: var(--transition-normal);
+  border: 1px solid rgba(0,0,0,0.03);
+}
+
+.product:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+}
+
+.product-top {
+  background: var(--color-surface);
+  position: relative;
+  border-radius: var(--radius-xl);
+}
+
+.product-shop {
+  background: var(--color-surface);
+  padding: 20px;
+  position: relative;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-normal);
+}
+
+.product-shop:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.product-content {
+  width: 100%;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.product h3 {
+  font-weight: 500;
+  font-size: 20px;
+}
+
+.product .rate i {
+  font-size: 15px;
+  color: #ffcd4e;
+  margin: 5px 5px 5px 0;
+}
+
+.product .price {
+  display: flex;
+  justify-content: space-between;
+  color: #e94560;
+}
+
+.product button {
+  background: none;
+  color: var(--color-primary);
+  font-size: 20px;
+  border: 1px solid rgba(233, 69, 96, 0.2);
+  width: 35px;
+  height: 35px;
+  border-radius: var(--radius-full);
+  transition: var(--transition-normal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product button:hover {
+  cursor: pointer;
+  background: var(--color-primary);
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.product-like {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 10px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.product-like label {
+  background-color: #0f3460;
+  padding: 1px 10px;
+  font-size: 12px;
+  color: #fff;
+  border-radius: 50px;
+}
+
+.product-like i {
+  font-size: 20px;
+  margin: 10px 3px;
+}
+
+.product:hover .product-like {
+  opacity: 1;
+  cursor: pointer;
+}
+
+.control-btn .next,
+.control-btn .prev {
+  position: absolute;
+  top: 40%;
+  width: 50px;
+  height: 50px;
+  line-height: 55px;
+  background: #0f3460;
+  border-radius: 50%;
+  transition: 0.5s;
+  z-index: 5;
+}
+
+.control-btn .prev {
+  left: -20px;
+}
+
+.control-btn .next {
+  right: -20px;
+}
+
+.control-btn .next i,
+.control-btn .prev i {
+  font-size: 20px;
+  transition: 0.5s;
+  color: #fff;
+}
+
+.control-btn .next:hover,
+.control-btn .prev:hover {
+  background: #e94560;
+  color: #fff;
+  cursor: pointer;
+}
+
+@media only screen and (max-width: 1440px) {
+  .slider-container {
+    gap: 2rem;
+  }
+
+  .slider .box {
+    gap: 1rem;
+  }
+
+  .product-content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .slider-container {
+    flex-direction: column-reverse;
+    gap: 1rem;
+  }
+
+  .slider h1 {
+    font-size: 1.3rem;
+  }
+
+  .slider p {
+    /* margin: 16px 0; */
+    font-size: 0.8rem;
+  }
+
+  .slider ul {
+    position: absolute;
+    bottom: -5%;
+  }
+
+  .slider ul li button {
+    background: transparent;
+    color: transparent;
+  }
+
+  .contentWidth {
+    max-width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .control-btn .next,
+  .control-btn .prev {
+    position: absolute;
+    top: 40%;
+    width: 30px;
+    height: 30px;
+    line-height: 55px;
+    background: #0f3460;
+    border-radius: 50%;
+    transition: 0.5s;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .control-btn .next i,
+  .control-btn .prev i {
+    font-size: 10px;
+    transition: 0.5s;
+    color: #fff;
+  }
+
+  .control-btn .prev {
+    left: -10px;
+  }
+
+  .control-btn .next {
+    right: -10px;
+  }
+
+  .product-content {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

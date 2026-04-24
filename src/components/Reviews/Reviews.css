@@ -1,0 +1,84 @@
+#reviews {
+    padding: 2.5rem 1rem;
+    text-align: center;
+  }
+  
+  #reviews h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+  }
+  
+  #reviews .relative {
+    position: relative;
+    max-width: 600px;
+    margin: auto;
+  }
+  
+  #reviews button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #e2e8f0;
+    padding: 0.5rem;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  #reviews button:hover {
+    background-color: #cbd5e1;
+  }
+  
+  #reviews button:first-of-type {
+    left: -40px;
+  }
+  
+  #reviews button:last-of-type {
+    right: -40px;
+  }
+  
+  #reviews .p-5 {
+    padding: 1.5rem;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+  }
+  
+  #reviews img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: auto;
+  }
+  
+  #reviews .text-lg {
+    color: #4b5563;
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+  }
+  
+  #reviews .text-xl {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1f2937;
+  }
+  
+  #reviews .stars {
+    display: flex;
+    justify-content: center;
+    margin-top: 0.5rem;
+    color: #facc15;
+  }
+  
+  #reviews .stars span {
+    font-size: 1.5rem;
+    color: #facc15;
+    margin: 0 2px;
+  }
+  .rate span{
+    color: #facc15;
+  }
+  

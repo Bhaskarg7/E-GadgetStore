@@ -1,0 +1,19 @@
+footer {
+  background-color: #0f3460;
+  padding: 50px 70px;
+  color: #fff;
+}
+
+footer h2 {
+  margin-bottom: 20px;
+}
+
+footer li {
+  margin-bottom: 10px;
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+.icon-footer {
+  cursor: pointer;
+}

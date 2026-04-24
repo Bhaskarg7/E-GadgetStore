@@ -1,0 +1,108 @@
+.single-product {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px;
+  background: #f5f5f5;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.single-product:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.heading-prod {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.single-product-flex {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.single-img img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.price {
+  font-size: 20px;
+  color: #28a745;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.description {
+  flex: 1;
+}
+
+.description h2 {
+  font-size: 22px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+ul li {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+.discount-message strong {
+  margin-top: 20px;
+  color: #d9534f;
+  font-weight: bold;
+}
+
+/* Buttons Row */
+.btn-row {
+  display: flex;               /* Keeps buttons on the same line */
+  gap: 15px;                   /* Space between buttons */
+  margin-top: 20px;
+}
+
+/* Button Styling */
+.btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+  border: none;
+  color: #fff;
+}
+
+/* Uniform Styling */
+.same-style {
+  background: #28a745;         /* Green color */
+}
+
+.same-style:hover {
+  background: #218838;
+}
+
+.rate-single i {
+  color: #ffc107;
+  font-size: 18px;
+  margin: 2px;
+}
+
+/* back btn */
+.btn1 {
+  background: gray;         /* Green color */
+}
+
+.btn1:hover {
+  background: #a9a9a9da;
+}
